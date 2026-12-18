@@ -1,6 +1,6 @@
-# Hands-On Large Language Models: 25-minute daily sprint
+# Hands-On Large Language Models: reading sprint
 
-Plan for reading *Hands-On Large Language Models* (Alammar and Grootendorst, O'Reilly 2024) at 25 minutes a day.
+Plan for reading *Hands-On Large Language Models* (Alammar and Grootendorst, O'Reilly 2024) on a weekday 50 min, weekend 2 h routine.
 
 - **Plan:** from Sat 19 Dec 2026 to Fri 29 Jan 2027 (7 weekly sprints). Ch1 pp. 23-31 done.
 - **Rhythm:** Mon-Fri 50 min reading (about 15 pages). Sat 2 h lab. Sun 50 min reading + 70 min lab.
