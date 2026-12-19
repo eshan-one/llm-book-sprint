@@ -10,3 +10,4 @@ One line per session: date, chapter, the one idea.
 - Using an LLM loads two things: the model and its tokenizer. `transformers.pipeline` wraps both.
 - Pipeline knobs: `return_full_text`, `max_new_tokens`, `do_sample` (False = always the most probable token; sampling comes in Ch6).
 - Prompts are a list of `{"role", "content"}` messages. First text in the book: Phi-3-mini tells a chicken joke (`chapter01/first_text.py`).
+- Ran `chapter01/first_text.py` locally (Mac, Apple GPU): got "Why did the chicken join the band? Because it had the drumsticks!" See `chapter01/output.md`. The first run downloads about 7.6 GB; later runs use the cache.
