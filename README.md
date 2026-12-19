@@ -13,3 +13,7 @@ Plan for reading *Hands-On Large Language Models* (Alammar and Grootendorst, O'R
 - **Optional:** Ch 9 (multimodal).
 
 Capture one idea per session in `NOTES.md`.
+
+## Credit and disclaimer
+- Code in `chapterNN/` is adapted from the book's official repo: https://github.com/HandsOnLLM/Hands-On-Large-Language-Models.
+- This is an independent study log. It contains my own notes and a schedule, not the book's text. Buy the book: *Hands-On Large Language Models*, Jay Alammar and Maarten Grootendorst, O'Reilly 2024.

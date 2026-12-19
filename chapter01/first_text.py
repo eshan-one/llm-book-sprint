@@ -1,4 +1,8 @@
-"""Chapter 1: generate your first text (book pp. 61-64), adapted to run without an NVIDIA GPU."""
+"""Chapter 1: generate your first text, adapted to run without an NVIDIA GPU.
+
+Adapted from the code of "Hands-On Large Language Models" by Jay Alammar and Maarten Grootendorst
+(O'Reilly, 2024): https://github.com/HandsOnLLM/Hands-On-Large-Language-Models (Apache-2.0).
+"""
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline
 
