@@ -11,3 +11,10 @@ One line per session: date, chapter, the one idea.
 - Pipeline knobs: `return_full_text`, `max_new_tokens`, `do_sample` (False = always the most probable token; sampling comes in Ch6).
 - Prompts are a list of `{"role", "content"}` messages. First text in the book: Phi-3-mini tells a chicken joke (`chapter01/first_text.py`).
 - Ran `chapter01/first_text.py` locally (Mac, Apple GPU): got "Why did the chicken join the band? Because it had the drumsticks!" See `chapter01/output.md`. The first run downloads about 7.6 GB; later runs use the cache.
+
+## Sun 20 - Mon 21 Dec 2026: Ch2 (pp. 67-115)
+- LLMs read tokens, not words; each model ships with its own tokenizer, which splits text into words, subwords, characters or bytes.
+- Every token has an embedding (a vector). Language models turn these into contextual embeddings; text embeddings cover whole sentences.
+- Word2vec learns vectors with contrastive training: which items appear together, and which don't.
+- The same trick recommends songs: playlist = sentence, song = word (`chapter02/`). That is an embedding model, not an LLM.
+- Lesson from my run: the default frequent-word subsampling wrecked results on tiny data; `sample=0` fixed it.
